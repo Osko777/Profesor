@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--AGREGAR ENCABEZADO DE STRUTS PARA OBTENER LAS ETIQUETAS XML
+
+1.- WINDOW - PREFERENCES - XML WILD WEB DEVELOPER - 
+ACTIVAR LAS DESCARGAS DE RECURSOS XML - APPLY AND CLOSE
+
+-->
+<!DOCTYPE struts PUBLIC
+"-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+"http://struts.apache.org/dtds/struts-2.0.dtd">
+
+<!--LOGICA DE NEGOCIO, AL LLAMAR LA CLASE 
+ActionEmployee ejecutar el metodo add y retornar SUCCESS-->
+<struts>
+	<package name="default" extends="hibernate-default">
+		<action name="alta" class="org.action.profesor.ActionProfesor" method="add">
+			<result name="input">/formulario.jsp</result>
+			<result name="success">/index.jsp</result>
+		</action>
+	</package>
+</struts>
